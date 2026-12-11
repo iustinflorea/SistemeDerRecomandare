@@ -1,7 +1,9 @@
 # PARTEA 1: pregatirea datelor (o singura data, la incarcarea CSV-ului) 
 
 # Pastram doar jocurile care au toate datele necesare si recomandam doar jocuri cu minim 100 de voturi
+
 jocuri_valide = jocuri cu nume, minim 1 jucator, timp > 0, complexitate > 0, rating > 0
+
 jocuri_folosite = jocuri_valide cu cel putin 100 voturi
 
 # Media ratingurilor
