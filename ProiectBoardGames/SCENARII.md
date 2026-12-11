@@ -1,7 +1,3 @@
-# Scenarii de functionare, cold start si long tail
-
-Scenariile se ruleaza pe datele reale (bgg_dataset.csv), cu conturi pregatite in baza de date.
-
 ## Scenariul 1 - utilizator nou (cold start)
 
 - Cont nou, fara raspunsuri si fara jocuri preferate, direct "Vezi recomandari".
@@ -36,8 +32,4 @@ Scenariile se ruleaza pe datele reale (bgg_dataset.csv), cu conturi pregatite in
 - Solutie: pragul de 100 de voturi si media ponderata Bayes (DEFCON 1 ajunge la 7.64), ca sa nu fie promovate jocuri cu rating umflat.
 - Limita: jocurile din coada lunga nu sunt recomandate. Extensie posibila: includerea lor optionala, cu mentiunea "mai putin cunoscut".
 
-## Alte probleme specifice
 
-- 961 de jocuri fara timp sau complexitate sunt excluse (nu se pot filtra).
-- 1.432 de jocuri fara mecanici si 9.437 fara domenii: similaritatea foloseste doar partea numerica pentru ele.
-- Filtre care se contrazic: nu golesc lista.
