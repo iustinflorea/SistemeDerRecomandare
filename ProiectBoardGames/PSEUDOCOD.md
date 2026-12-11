@@ -10,9 +10,13 @@ jocuri_folosite = jocuri_valide cu cel putin 100 voturi
 rating_mediu = media ratingurilor din jocuri_folosite
 
 pentru fiecare joc:
+
     # Rating ponderat: cu putine voturi, ratingul e tras spre media generala; cu multe voturi ramane cel real
+    
     rating_ponderat = voturi/(voturi+100) * rating + 100/(voturi+100) * rating_mediu
+    
     calitate = (rating_ponderat - minim) / (maxim - minim)
+    
     dificultate_invatare = 0.7 * complexitate + 0.3 * (1 + 4 * min(1, nr_mecanici / 12))  # Dificultate de invatare estimata, pe scara 1-5: 70% complexitate, 30% numar de mecanici
 
 
