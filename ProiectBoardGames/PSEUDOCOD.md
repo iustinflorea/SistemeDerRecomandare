@@ -1,4 +1,4 @@
-# ============ PARTEA 1: pregatirea datelor (o singura data, la incarcarea CSV-ului) ============
+# PARTEA 1: pregatirea datelor (o singura data, la incarcarea CSV-ului) 
 
 # Pastram doar jocurile care au toate datele necesare si recomandam doar jocuri cu minim 100 de voturi
 jocuri_valide = jocuri cu nume, minim 1 jucator, timp > 0, complexitate > 0, rating > 0
@@ -14,7 +14,7 @@ pentru fiecare joc:
     dificultate_invatare = 0.7 * complexitate + 0.3 * (1 + 4 * min(1, nr_mecanici / 12))  # Dificultate de invatare estimata, pe scara 1-5: 70% complexitate, 30% numar de mecanici
 
 
-# ============ PARTEA 2: calculul recomandarilor ============
+# PARTEA 2: calculul recomandarilor 
 
 # Jocurile preferate = jocurile favorite din chestionar + jocurile apreciate cu inima
 jocuri_preferate = jocuri_favorite + jocuri_apreciate
@@ -33,7 +33,7 @@ pentru fiecare joc din jocuri_folosite, in afara de cele ascunse si de cele pref
 returneaza jocurile sortate descrescator dupa scor
 
 
-# ============ PARTEA 3: asemanarea dintre doua jocuri ============
+# PARTEA 3: asemanarea dintre doua jocuri 
 
 asemanare(a, b):
     # Cat de apropiate sunt jocurile ca numar de jucatori, durata si complexitate (0 la 1)
