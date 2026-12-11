@@ -12,7 +12,7 @@ Sursa de date este fisierul CSV (Kaggle, BoardGameGeek), citit direct in aplicat
 |---|---|---|---|
 | Users | username, parola, data crearii | la inregistrare | autentificare, identificarea profilului |
 | Profiles | raspunsurile din chestionar: jucatori, timp de joc, timp de invatare, complexitate | la "Vezi recomandari" | filtre de context: elimina jocurile nepotrivite si ordoneaza dupa potrivire |
-| FavoriteGames | jocurile preferate alese in chestionar (max 5) | la "Vezi recomandari" | jocuri de referinta pentru similaritate ("Asemanator cu ...") |
+| FavoriteGames | jocurile preferate alese in chestionar | la "Vezi recomandari" | jocuri de referinta pentru similaritate ("Asemanator cu ...") |
 | Actions | like sau hide pe un joc, cu data | imediat, la apasarea butonului | like: se adauga la jocurile preferate pentru similaritate; hide: jocul este exclus din recomandari |
 
 ## Cum se folosesc datele
